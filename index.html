@@ -25,6 +25,12 @@
             color: #007bff;
             margin-bottom: 5px;
         }
+        h2 {
+            color: #e94e77; /* Warna baru untuk judul ucapan */
+            margin-top: 30px;
+            border-bottom: 2px solid #e94e77;
+            padding-bottom: 5px;
+        }
         p {
             margin-bottom: 20px;
             font-size: 1.1em;
@@ -44,7 +50,7 @@
             margin-bottom: 20px;
             border: 1px solid #ccc;
             border-radius: 6px;
-            box-sizing: border-box; /* Penting agar padding tidak melebarkan input */
+            box-sizing: border-box; 
             font-size: 1em;
         }
         textarea {
@@ -70,6 +76,25 @@
             font-size: 0.9em;
             color: #666;
         }
+        /* Style untuk Pesan Ucapan */
+        .ucapan-card {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+        }
+        .ucapan-card p {
+            margin: 5px 0;
+            font-size: 1em;
+        }
+        .ucapan-card blockquote {
+            margin: 10px 0;
+            padding: 10px 15px;
+            border-left: 4px solid #007bff; /* Warna garis biru */
+            font-style: italic;
+            background-color: #eaf6ff;
+        }
     </style>
 </head>
 <body>
@@ -77,7 +102,9 @@
         <h1>Selamat Hari Guru Nasional! 🍎</h1>
         <p>Tuliskan ucapan terima kasihmu untuk guru-gurumu di sini. Pesanmu akan tersimpan dan menjadi kenangan indah!</p>
         
-        <form action="YOUR_FORMSPREE_ENDPOINT" method="POST">
+        <form name="ucapan_guru" method="POST" data-netlify="true">
+            
+            <input type="hidden" name="form-name" value="ucapan_guru" />
             
             <label for="nama_pengirim">Nama Anda (Siswa/Alumni):</label>
             <input type="text" id="nama_pengirim" name="Nama Pengirim" required placeholder="Contoh: Budi Santoso">
@@ -90,10 +117,21 @@
 
             <button type="submit">Kirim Ucapan! ✨</button>
             
-            <input type="hidden" name="_next" value="https://www.kangtho.com/">
-            <input type="hidden" name="_subject" value="Ucapan Hari Guru Baru">
-            
         </form>
+        <hr style="margin: 40px 0; border: 0; border-top: 1px dashed #ccc;">
+
+        <h2>💖 Ucapan Tulus dari Siswa/Alumni Lainnya</h2>
+        <div id="display-ucapan">
+            
+            <div class="ucapan-card">
+                <p><strong>Dari: (Contoh Pengirim)</strong></p>
+                <p><strong>Untuk: (Contoh Guru)</strong></p>
+                <blockquote>
+                    (Contoh Pesan: Pesan-pesan yang Anda tempel di sini akan muncul di halaman web!)
+                </blockquote>
+            </div>
+
+            </div>
         
         <div class="footer">
             <p>Dibuat dengan ❤️ untuk para Pahlawan Tanpa Tanda Jasa.</p>
