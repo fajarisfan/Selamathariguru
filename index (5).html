@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Hari Guru Nasional! 👩‍🏫</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            margin-bottom: 5px;
+        }
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        form {
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box; /* Penting agar padding tidak melebarkan input */
+            font-size: 1em;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Selamat Hari Guru Nasional! 🍎</h1>
+        <p>Tuliskan ucapan terima kasihmu untuk guru-gurumu di sini. Pesanmu akan tersimpan dan menjadi kenangan indah!</p>
+        
+        <form action="YOUR_FORMSPREE_ENDPOINT" method="POST">
+            
+            <label for="nama_pengirim">Nama Anda (Siswa/Alumni):</label>
+            <input type="text" id="nama_pengirim" name="Nama Pengirim" required placeholder="Contoh: Budi Santoso">
+
+            <label for="nama_guru">Nama Guru yang Dituju:</label>
+            <input type="text" id="nama_guru" name="Nama Guru yang Dituju" required placeholder="Contoh: Pak Herman (Guru Matematika)">
+
+            <label for="ucapan">Pesan Ucapan Terima Kasih:</label>
+            <textarea id="ucapan" name="Pesan Ucapan" required placeholder="Contoh: Terima kasih, Pak! Ilmu dari Bapak sangat bermanfaat bagi saya. Selamat Hari Guru!"></textarea>
+
+            <button type="submit">Kirim Ucapan! ✨</button>
+            
+            <input type="hidden" name="_next" value="https://www.kangtho.com/">
+            <input type="hidden" name="_subject" value="Ucapan Hari Guru Baru">
+            
+        </form>
+        
+        <div class="footer">
+            <p>Dibuat dengan ❤️ untuk para Pahlawan Tanpa Tanda Jasa.</p>
+        </div>
+    </div>
+</body>
+</html>
