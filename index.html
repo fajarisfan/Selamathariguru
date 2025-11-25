@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selamat Hari Guru Nasional! 👩‍🏫</title>
     <style>
+        /* ... (CSS disamakan dengan sebelumnya) ... */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f7f6;
@@ -26,7 +27,7 @@
             margin-bottom: 5px;
         }
         h2 {
-            color: #e94e77; /* Warna baru untuk judul ucapan */
+            color: #e94e77;
             margin-top: 30px;
             border-bottom: 2px solid #e94e77;
             padding-bottom: 5px;
@@ -50,7 +51,7 @@
             margin-bottom: 20px;
             border: 1px solid #ccc;
             border-radius: 6px;
-            box-sizing: border-box; 
+            box-sizing: border-box;
             font-size: 1em;
         }
         textarea {
@@ -91,7 +92,7 @@
         .ucapan-card blockquote {
             margin: 10px 0;
             padding: 10px 15px;
-            border-left: 4px solid #007bff; /* Warna garis biru */
+            border-left: 4px solid #007bff;
             font-style: italic;
             background-color: #eaf6ff;
         }
@@ -105,6 +106,8 @@
         <form name="ucapan_guru" method="POST" data-netlify="true">
             
             <input type="hidden" name="form-name" value="ucapan_guru" />
+            
+            <input type="hidden" name="_redirect" value="/index.html" /> 
             
             <label for="nama_pengirim">Nama Anda (Siswa/Alumni):</label>
             <input type="text" id="nama_pengirim" name="Nama Pengirim" required placeholder="Contoh: Budi Santoso">
